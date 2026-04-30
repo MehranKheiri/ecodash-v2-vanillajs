@@ -1,0 +1,23 @@
+{
+    "metrics": {
+        "production_tons": 105000,
+        "energy_kwh": 16500000,
+        "water_m3": 48000,
+        "waste_tons": 950,
+        "recycling_rate": 25,
+        "transport_emissions": 1500,
+        "aqi": 55,
+        "pm25": 14.2,
+        "pm10": 35.1
+    },
+    "calculated": {
+        "transparency_score": 100,
+        "carbon_footprint_tons": 6649.0,
+        "aqi_status": "Moderate \ud83d\udfe1",
+        "aqi_desc": "Air quality is acceptable. However, there may be a risk for some people.",
+        "impact": {
+            "cars": 1445,
+            "trees": 302227
+        }
+    }
+}

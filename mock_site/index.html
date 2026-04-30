@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qafqaz Cement | Sustainable Future</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Qafqaz Cement</div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Products</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#sustainability" class="active">Sustainability</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Building Azerbaijan's Future,<br><span class="highlight">Sustainably.</span></h1>
+            <p>We produce the highest quality cement with a commitment to zero-waste, energy efficiency, and full public transparency.</p>
+            <a href="#sustainability" class="btn">View Our Live Eco-Data</a>
+        </div>
+    </section>
+
+    <section id="sustainability" class="sustainability-section">
+        <div class="container">
+            <div class="text-content">
+                <h2>Our Commitment to Transparency</h2>
+                <p>At Qafqaz Cement, we believe that true sustainability requires absolute transparency. Instead of yearly reports hidden in PDFs, we publish our environmental impact <strong>live</strong>. Anyone can track our energy use, water consumption, and carbon footprint.</p>
+                <div class="features">
+                    <div class="feature">
+                        <h3>🌱 100% Open Data</h3>
+                        <p>Track our metrics in real-time.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>🔄 Circular Economy</h3>
+                        <p>We repurpose 25% of all waste.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="dashboard-widget">
+                <!-- ECO-DASH NATIVE WIDGET CONTAINER -->
+                <div id="eco-dash"></div>
+                <!-- INCLUDE ECO-DASH JS -->
+                <script src="ecodash-widget.js"></script>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Qafqaz Cement. All rights reserved. Demo for Hackathon.</p>
+    </footer>
+</body>
+</html>
